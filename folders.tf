@@ -1,4 +1,4 @@
-resource "google_folder" "platform" {
-  display_name = "platform"
+resource "google_folder" "kevin_labs" {
+  display_name = "kevin-labs"
   parent       = "organizations/${var.org_id}"
 }

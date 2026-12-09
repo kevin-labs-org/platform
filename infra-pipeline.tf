@@ -2,7 +2,7 @@ module "infra_pipeline" {
   source  = "terraform-google-modules/project-factory/google"
   version = "~> 18.3"
 
-  folder_id       = google_folder.platform.id
+  folder_id       = google_folder.kevin_labs.id
   billing_account = var.billing_account_id
   name            = "lol-service"
 

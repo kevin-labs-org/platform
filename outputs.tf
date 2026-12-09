@@ -1,5 +1,5 @@
 output "folder_id" {
-  value = google_folder.platform.folder_id
+  value = google_folder.kevin_labs.folder_id
   description = "Platform folder id"
 }
 
