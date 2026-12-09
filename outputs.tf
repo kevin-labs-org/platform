@@ -8,8 +8,12 @@ output "infra_pipeline_project" {
   value = module.infra_pipeline.project_id
 }
 
+output "infra_pipeline_service_account" {
+  description = "Infrastructure Pipeline Service Account"
+  value = google_service_account.lol_service
+}
+
 output "nonprod_folder" {
   value = google_folder.nonprod.folder_id
   description = "Nonprod folder id"
 }
-
