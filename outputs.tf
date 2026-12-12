@@ -1,19 +1,19 @@
-output "folder_id" {
+output "platform_folder_id" {
   value = google_folder.kevin_labs.folder_id
   description = "Platform folder id"
 }
 
 output "infra_pipeline_project" {
-  description = "Infrastructure Pipeline id"
   value = module.infra_pipeline.project_id
+  description = "Infrastructure Pipeline id"
 }
 
-output "infra_pipeline_service_account" {
-  description = "Infrastructure Pipeline Service Account"
-  value = google_service_account.lol_service
+output "wif_pool_id" {
+  value = google_iam_workload_identity_pool.hcp.id
+  description = "WIF Pool ID"
 }
 
-output "nonprod_folder" {
-  value = google_folder.nonprod.folder_id
-  description = "Nonprod folder id"
+output "wif_pool_provider_id" {
+  value = google_iam_workload_identity_pool_provider.hcp.id
+  description = "WIF Pool Provider ID"
 }
